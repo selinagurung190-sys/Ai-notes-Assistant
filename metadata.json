@@ -1,0 +1,7 @@
+{
+  "name": "AI Notes Assistant",
+  "description": "A modern, AI-powered Notes App that helps users capture, organize, and summarize their thoughts efficiently using text, voice, and images. Features AI summarization, smart tagging, mood tracking, and a conversational AI assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
